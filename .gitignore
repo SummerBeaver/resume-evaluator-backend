@@ -1,0 +1,5 @@
+.env
+evaluator.db
+node_modules/
+reports/
+test-result.json
